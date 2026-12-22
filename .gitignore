@@ -1,0 +1,11 @@
+*.blend1
+*.blend2
+__pycache__/
+.DS_Store
+skidl_REPL.*
+*.erc
+analysis/spice/out/
+slprj/
+*.slxc
+*.asv
+*.autosave
